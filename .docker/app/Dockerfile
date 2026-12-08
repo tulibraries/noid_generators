@@ -9,22 +9,22 @@ USER 0
 ENV TMPDIR=/secure-tmp
 
 RUN apk add -U --no-cache \
-      bash=5.3.9-r1 \
-      gcompat=1.1.0-r4 \
+      bash=5.3.9-r2 \
+      gcompat=1.1.0-r5 \
       tzdata=2026f-r0 \
-      postgresql17-client=17.12-r0 \
-      libstdc++=15.2.0-r5 \
+      postgresql17-client=17.12-r1 \
+      libstdc++=15.2.0-r9 \
       libxslt=1.1.43-r4 && \
     apk add -U --no-cache --virtual build-dependencies \
       build-base=0.5-r4 \
-      libffi-dev=3.8.2-r0 \
+      libffi-dev=3.8.2-r1 \
       libsass-dev=3.6.6-r0 \
-      git=2.54.1-r0 \
-      postgresql17-dev=17.12-r0 \
+      git=2.56.1-r0 \
+      postgresql17-dev=17.12-r1 \
       libxslt-dev=1.1.43-r4 \
-      nodejs=24.22.3-r0 \
-      yaml=0.2.5-r2 \
-      yaml-dev=0.2.5-r2 \
+      nodejs=26.13.1-r1 \
+      yaml=0.2.7-r0 \
+      yaml-dev=0.2.7-r0 \
       yarn=1.22.22-r1 && \
     gem install bundler:2.3.3 && \
     bundle config build.nokogiri --use-system-libraries && \
