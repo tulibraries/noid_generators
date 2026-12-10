@@ -22,7 +22,7 @@ RUN apk add -U --no-cache \
       git=2.56.1-r0 \
       postgresql17-dev=17.12-r1 \
       libxslt-dev=1.1.43-r4 \
-      nodejs=26.13.1-r1 \
+      nodejs=26.15.0-r1 \
       yaml=0.2.7-r0 \
       yaml-dev=0.2.7-r0 \
       yarn=1.22.22-r1 && \
