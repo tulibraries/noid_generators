@@ -17,6 +17,27 @@
 # See http://rubydoc.info/gems/rspec-core/RSpec/Core/Configuration
 
 ENV["RAILS_ENV"] ||= "test"
+
+require "simplecov"
+require "simplecov-lcov"
+
+SimpleCov::Formatter::LcovFormatter.config do |c|
+  c.report_with_single_file = true
+  c.single_report_path = "coverage/lcov/app.lcov"
+end
+
+SimpleCov.formatters = SimpleCov::Formatter::MultiFormatter.new(
+  [
+    SimpleCov::Formatter::HTMLFormatter,
+    SimpleCov::Formatter::LcovFormatter
+  ]
+)
+
+SimpleCov.start("rails") do
+  add_filter "app/channels"
+  add_filter "app/jobs"
+end
+
 require File.expand_path("../../config/environment", __FILE__)
 require "rspec/rails"
 require "rack_session_access/capybara"
