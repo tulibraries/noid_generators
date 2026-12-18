@@ -404,6 +404,7 @@ GEM
       actionpack (>= 7.0)
       activemodel (>= 7.0)
     simplecov (1.2.0)
+    simplecov-lcov (0.9.0)
     sorbet-runtime (0.6.13492)
     spring (3.0.0)
     thor (1.5.0)
@@ -497,6 +498,7 @@ DEPENDENCIES
   simple_auth
   simple_form
   simplecov
+  simplecov-lcov
   spring (= 3.0)
   turbo-rails
   tzinfo-data
