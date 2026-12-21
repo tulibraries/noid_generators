@@ -60,6 +60,7 @@ group :test do
   gem "rspec-activemodel-mocks"
   gem "rspec-rails"
   gem "simplecov", require: false
+  gem "simplecov-lcov", require: false
   gem "webmock"
 end
 
